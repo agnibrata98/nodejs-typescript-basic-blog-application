@@ -1,0 +1,295 @@
+{
+	"info": {
+		"_postman_id": "6cf3a05e-cdbc-47b4-af0c-84ac539090fc",
+		"name": "blog-typescript-api",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "40066407"
+	},
+	"item": [
+		{
+			"name": "http://localhost:8000/api/auth/login",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"email\": \"bruce@gmail.com\",\r\n    \"password\": \"abcd1234\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/auth/login",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"auth",
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/auth/register",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"name\": \"Author 2\",\r\n    \"email\": \"author2@gmail.com\",\r\n    \"phone\": \"9865754168\",\r\n    \"address\": \"Barasat, North 24 Pgs\",\r\n    \"password\": \"abcd1234\",\r\n    \"role\": \"author\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/auth/register",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"auth",
+						"register"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/blog/create-blog",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "authorization",
+						"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MGFjZWEzMDU2NzhhMTFhOTU0NGQ4OSIsImVtYWlsIjoiYXV0aG9yMkBnbWFpbC5jb20iLCJyb2xlIjoiYXV0aG9yIiwiaWF0IjoxNzYyMzQ1NTI5LCJleHAiOjE3NjIzNDkxMjl9.pjKeYvyGrgnavZJOdDuQPXQSR9IKvgnKVc6CBUToA1c",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "title",
+							"value": "New third Blog from author 2",
+							"type": "text"
+						},
+						{
+							"key": "description",
+							"value": "This is a beautiful description of my third article",
+							"type": "text"
+						},
+						{
+							"key": "blogImage",
+							"type": "file",
+							"src": "/C:/Users/Agnibrata Shee/Pictures/Saved Pictures/9781626924888.jpg"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/blog/create-blog",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"blog",
+						"create-blog"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/blog/all-blogs",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "authorization",
+						"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MGFjZTg1MDU2NzhhMTFhOTU0NGQ4NiIsImVtYWlsIjoiYXV0aG9yMUBnbWFpbC5jb20iLCJyb2xlIjoiYXV0aG9yIiwiaWF0IjoxNzYyMzE4ODkwLCJleHAiOjE3NjIzMjI0OTB9.KPXOZy87JjPSadV2bBquw673tQRMXj6A6A0SUNPnrWc",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"url": {
+					"raw": "http://localhost:8000/api/blog/all-blogs",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"blog",
+						"all-blogs"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/comment/create-comment/690b4635172005d19941fa65",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "authorization",
+						"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MGExMWE3NDYzNTBkYzIwY2IwODYwMCIsImVtYWlsIjoiYnJ1Y2VAZ21haWwuY29tIiwicm9sZSI6InVzZXIiLCJpYXQiOjE3NjIzNDcyNTAsImV4cCI6MTc2MjM1MDg1MH0.552OSWnjiwZGiiQioDZZHwsJWOmlXD6tpJ5nsnUfh3U",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"comment\": \"This is a commnent from bruce\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/comment/create-comment/690b4635172005d19941fa65",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"comment",
+						"create-comment",
+						"690b4635172005d19941fa65"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/blog/blog-details/690b4635172005d19941fa65",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8000/api/blog/blog-details/690b4635172005d19941fa65",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"blog",
+						"blog-details",
+						"690b4635172005d19941fa65"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/blog/author-blogs/690acea305678a11a9544d89",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "authorization",
+						"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MGEwZTYxNDBhYmY1YmMzZjJlNGRjNCIsImVtYWlsIjoiam9obkBnbWFpbC5jb20iLCJyb2xlIjoidXNlciIsImlhdCI6MTc2MjM0NTgxOSwiZXhwIjoxNzYyMzQ5NDE5fQ.ijro7EWE-Z0hkYbWDX4qoo2RyeeqokKVwUVi7tvfu5Y",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:8000/api/blog/author-blogs/690acea305678a11a9544d89",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"blog",
+						"author-blogs",
+						"690acea305678a11a9544d89"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/api/user/get-profile",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "authorization",
+						"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MGFjZTg1MDU2NzhhMTFhOTU0NGQ4NiIsImVtYWlsIjoiYXV0aG9yMUBnbWFpbC5jb20iLCJyb2xlIjoiYXV0aG9yIiwiaWF0IjoxNzYyMzE1OTY1LCJleHAiOjE3NjIzMTk1NjV9.7LV7syKJGMZx9gKI100DPQ7CDWx93UCmYsaSNwZteuU",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/user/get-profile",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"user",
+						"get-profile"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
